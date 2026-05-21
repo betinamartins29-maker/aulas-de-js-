@@ -1,0 +1,35 @@
+:root {
+    /* :root é um seletor CSS que representa o elemento raiz do documento, geralmente o elemento <html>. Ele é usado para definir variáveis CSS globais que podem ser reutilizadas em todo o documento. */
+    scroll-behavior: smooth;
+    font-size: 62.5%; 
+    /* equivale a 10px
+     */
+}
+div{
+    height:100vh;
+    /* height altura que vai ocupar vh tela ou seja 100% da altura da tela */
+    width: 100vw;
+    /* width largura que vai ocupar vw tela ou seja 100% da largura da tela */
+    border:2px double palevioletred;
+}
+#cx1 {
+background-color: blueviolet
+}
+#cx2 {
+    background-color: rgb(101, 205, 236);
+    
+}
+#cx3 {
+    background-color: rgb(211, 43, 226);
+    font-size: 2.3rem;
+}
+ol{
+    font-size: 20px;
+}
+li{
+    font-size: 2.5em;
+}
+a{
+    font-size: 1.5em;
+    /* equivalente a 60px */
+}

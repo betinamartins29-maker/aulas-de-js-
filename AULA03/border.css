@@ -1,0 +1,23 @@
+#titulo {
+  border: 2px double red;
+  /* double tipo de borda podendo ser none, inset, outset */
+
+}
+
+p.paragrafo {
+  border-top: 5px solid gray;
+  border-right:10px double white;
+  border-bottom:5px dotted gray;
+  border-left:10px dashed white;
+}
+
+h1, p {
+background-color: crimson;
+}
+
+main p {
+  font-size: 20px;
+  font-style: italic;
+  text-align: center;
+}
+

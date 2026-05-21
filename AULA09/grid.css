@@ -1,0 +1,45 @@
+.container {
+    height: 70vh;
+    padding: 10px;
+    background-color: gray;
+    border: 1px double black;
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    /* px,%,fr, automático repeat para aplicar a regra em todas ao mesmo tempo */
+    /* com porcentagem ele ocupa todo espaço das colunas. */
+    /* define o número de colunas e o tamanho delas */
+    grid-template-rows: repeat(4,120px);
+    /* define o número de linhas e o tamanho delas */
+    grid-template-areas: 
+    'header header header'
+    'main main prop'
+    'main main prop'
+    'footer footer footer'
+    ;
+
+}
+.container div{
+   padding: 12px;
+   /* grossura da linha */
+   border: 1px solid #ca5266;
+}
+.cx1{
+    background-color: aquamarine;
+    grid-area: header;
+    
+}
+.cx2{
+    background-color: #3939db;
+    grid-area: main;
+    
+    
+}
+.cx3
+{
+    background-color: #109426;
+   grid-area: prop;
+}
+.cx4{
+background-color: blueviolet;
+grid-area: footer;
+}

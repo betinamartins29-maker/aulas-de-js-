@@ -1,0 +1,49 @@
+.container {
+    height: 500px;
+    width: 700px;
+    background-color: #ff004cea;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-end;
+    /* center e flex-end, space btween e evenly */
+    direction: rtl;
+    /* esquerda para direita e vice-versa */
+    flex-direction: row-reverse;
+     /* row e column-reverse colunas */
+     align-items: last baseline;
+     /* alinhamento na vertical, center*/
+     flex-wrap: wrap;
+     /* quebra de linha wrap-reverse quebra de baixo pra cima */
+    
+
+}
+
+.cx{
+ 
+/* height: 100px; */
+    /* width: 100px; */
+    border: 2px solid white;
+    margin: 10px;
+    
+
+}
+.cx1{
+    color: #808080da;
+    background-color: white;
+    order: 3;
+    /* troca de ordem das caixas */
+    flex-grow: 1;
+    /* aumenta o tamanho da caixa */
+    flex-shrink: 2;
+    /* diminui o tamanho da caixa */
+}
+.cx2{
+    color: #a81da8;
+    background-color: #84ce84;
+    order: 1;
+    flex-grow: 3;
+}
+.cx3{
+    color: #97142a;
+    background-color: rgb(41, 211, 211)
+}

@@ -1,0 +1,16 @@
+a:visited {
+    color: rgb(219, 22, 219);
+}
+.linksativos:active {
+color: slateblue;
+}
+#contato:focus {
+    background-color: rgb(84, 214, 171);
+    color: rgb(212, 78, 100);
+    font-weight: 500px;
+    font-family:fantasy;
+}
+h1:hover{
+    color: gray;
+    text-align: center;
+}

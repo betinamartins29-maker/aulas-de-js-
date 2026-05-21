@@ -1,0 +1,49 @@
+.container {
+    height: 70vh;
+    padding: 10px;
+    background-color: black;
+    border: 1px double white;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6,1fr);
+    grid-template-areas: 
+
+    'header header header header header header'
+    'nav nav main main main main'
+    'nav nav main main main main'
+    'article article article article prop prop'
+    'article article article article prop prop'
+    'footer footer footer footer footer footer';
+   
+
+}
+.container div{
+   padding: 12px;
+   border: 1px solid #ffffff65;
+   
+}
+.cx1{
+    background-color: aqua;
+    grid-area: header;
+}
+.cx2{
+    background-color: #3030b4;
+   grid-area: nav;
+}
+.cx3
+{
+    background-color: aquamarine;
+   grid-area: main;
+}
+.cx4{
+    background-color: #275cbe;
+    grid-area: article;
+}
+.cx5{
+    background-color: #78b0b9;
+    grid-area: prop;
+}
+.cx6{
+    background-color: #3191a1;
+    grid-area: footer;
+}

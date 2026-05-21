@@ -1,0 +1,52 @@
+body{
+    background-color: black;
+    text-align: center;
+    color: #ec6aec;
+}
+
+/* atingir telas enquanto forem menores de 400px
+tamanho da tela que vai ser aplicada a formatação. */
+
+@media screen and (max-width: 400px){
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+}
+/* speech para criação de leitor de tela */
+@media print and (max-width: 1000px) {
+    h2 {
+        color: red;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+    h3 {
+        color: #a86ae2;
+        text-align: center;
+    }
+}
+@media (orientation: landscape) {
+    h4 {
+        color: #c5a90d;
+        text-align: left;
+    }
+}
+/* telas maiores usar min-width */
+@media (min-width: 900px) {
+    h5 {
+        background-color: #a814a8;
+        color: #1bbb70;
+        text-align: center
+    }
+}
+/* min-width - para telas maiores  max para telas menores */
+@media (min-width: 850px) and (max-width: 900px) {
+    h6 {
+        background-color: white;
+        color: blue;
+        font-weight: 900;
+        
+    }
+}

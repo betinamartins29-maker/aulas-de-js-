@@ -1,0 +1,44 @@
+.container{
+height: 70vh;
+background-color: black;
+padding: 10px;
+display: grid;
+/* vai ser uma grade de linhas e colunas */
+grid-template-columns: repeat(2, auto);
+grid-template-rows: repeat(2, auto);
+gap: 10px;
+/* recuo total orizontal e verticalentre as cores */
+/* row-gap: 20px;/* 
+/* recuo na linha */
+/* column-gap: 5px;
+recuo na coluna */
+
+justify-items: stretch;
+/* align-items: stretch; */
+/* alinhamento das linhas orizontais start começo, centro meio, and end final*/
+/* stretch valor completo */
+/* place-items: start center; */
+/* alinhamento das linhas verticais */
+/* justify-content: center;  */
+/* alinhamento do conteúdo dentro do container*/
+/* align-content: end; distribui de forma igual preserva as laterais*/
+/* place-content: space-around start; */
+}
+
+.cx1{
+background-color: red;
+justify-self: center;
+align-self: center;
+/* alinhamentos direto na item não no container */
+
+}
+
+.cx2{
+background-color: blue;
+}   
+.cx3{
+background-color: green;    
+}       
+.cx4{
+background-color: yellow;
+}
